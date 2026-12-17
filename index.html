@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yanis Roblox</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  color: #222;
+}
+header {
+  background: #17191f;
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-size: 25px; font-weight: bold; }
+nav { background: white; padding: 15px; }
+nav a {
+  color: #333;
+  text-decoration: none;
+  margin-right: 18px;
+  font-weight: bold;
+}
+main { padding: 22px; }
+h1 { font-size: 30px; }
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 18px;
+}
+.game {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px #ccc;
+  text-align: center;
+  padding-bottom: 15px;
+}
+.picture {
+  height: 120px;
+  display: grid;
+  place-items: center;
+  font-size: 55px;
+  background: #dce8ff;
+}
+button {
+  background: #1769e0;
+  color: white;
+  border: 0;
+  padding: 10px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+button:hover { background: #064bb0; }
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #666;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">◈ YANIS ROBLOX</div>
+  <div>🎮 Mon univers</div>
+</header>
+
+<nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#jeux">Jeux</a>
+  <a href="#avatar">Avatar</a>
+</nav>
+
+<main id="accueil">
+  <h1>Bienvenue sur Yanis Roblox !</h1>
+  <p>Découvre des mondes, amuse-toi et crée tes propres jeux.</p>
+
+  <h2 id="jeux">🎮 Jeux populaires</h2>
+  <div class="games">
+
+    <div class="game">
+      <div class="picture">🏡</div>
+      <h3>Ma ville RP</h3>
+      <p>Vis dans une grande ville.</p>
+      <button onclick="jouer('Ma ville RP')">Jouer</button>
+    </div>
+
+    <div class="game">
+      <div class="picture">🌳</div>
+      <h3>Monde aventure</h3>
+      <p>Explore un monde merveilleux.</p>
+      <button onclick="jouer('Monde aventure')">Jouer</button>
+    </div>
+
+    <div class="game">
+      <div class="picture">🚗</div>
+      <h3>Course de voitures</h3>
+      <p>Participe à une course.</p>
+      <button onclick="jouer('Course de voitures')">Jouer</button>
+    </div>
+
+    <div class="game">
+      <div class="picture">🏰</div>
+      <h3>Mon château</h3>
+      <p>Construis ton royaume.</p>
+      <button onclick="jouer('Mon château')">Jouer</button>
+    </div>
+
+  </div>
+
+  <h2 id="avatar">🧑 Mon avatar</h2>
+  <div class="game" style="padding:20px">
+    <div style="font-size:65px">🧑‍🚀</div>
+    <p>Mon personnage</p>
+    <button onclick="changerAvatar()">Changer mon avatar</button>
+  </div>
+</main>
+
+<footer>
+  Yanis Roblox — Mon univers de jeux
+</footer>
+
+<script>
+function jouer(nom) {
+  alert("Bienvenue dans " + nom + " !");
+}
+function changerAvatar() {
+  alert("La personnalisation de l'avatar arrive bientôt !");
+}
+</script>
+
+</body>
+</html>
